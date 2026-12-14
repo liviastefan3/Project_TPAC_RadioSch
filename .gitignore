@@ -2,3 +2,5 @@ out/
 results/*
 !results/grafice/
 *.exe
+.qtenvrc
+ChangeLog
