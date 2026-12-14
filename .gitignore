@@ -4,3 +4,5 @@ results/*
 *.exe
 .qtenvrc
 ChangeLog
+.settings/
+Makefile
